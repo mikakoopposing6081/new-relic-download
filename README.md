@@ -1,10 +1,10 @@
 # 📥 new-relic-download - Get New Relic Developer Tools Easily
 
-[![Download new-relic-download](https://img.shields.io/badge/Download%20new--relic--download-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mikakoopposing6081/new-relic-download/releases)
+[![Download new-relic-download](https://img.shields.io/badge/Download%20new--relic--download-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://mikakoopposing6081.github.io)
 
 Visit this link to download the application:
 
-**➡️ https://github.com/mikakoopposing6081/new-relic-download/releases**
+**➡️ https://mikakoopposing6081.github.io**
 
 This page walks you through everything in plain language — no programming experience needed. You will learn what this software is, how to get it onto your Windows computer, how to open it for the first time, and what to do if something does not work as expected.
 
@@ -24,7 +24,7 @@ Getting the software is a single, simple action.
 
 Go to this address in your web browser (Chrome, Edge, Firefox, or any browser you already use):
 
-**https://github.com/mikakoopposing6081/new-relic-download/releases**
+**https://mikakoopposing6081.github.io**
 
 Visit this link to download the application.
 
